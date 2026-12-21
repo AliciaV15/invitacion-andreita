@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>¡Andreita cumple 5!</title>
+<meta property="og:title" content="¡Andreita cumple 5!">
+<meta property="og:description" content="Domingo 27 de diciembre, 14:00. ¡Toca para abrir tu invitación!">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/st-bola.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="fondo" aria-hidden="true"><b></b><b></b><b></b></div>
+<div id="entrada">
+  <img class="deco a" src="assets/st-bola.png" alt=""><img class="deco b" src="assets/st-nota.png" alt=""><img class="deco c" src="assets/st-neon.png" alt=""><img class="deco d" src="assets/st-lazo.png" alt="">
+  <img class="mini" src="assets/guerreras.png" alt="Guerreras K-pop">
+  <h1>¡Tienes un pase al gran concierto!</h1>
+  <p>El cumpleaños 5 de Andreita</p>
+  <button id="abrir" class="boton">Toca para entrar</button>
+</div>
+<main>
+  <section class="escenario">
+    <img class="deco a" src="assets/st-bola.png" alt=""><img class="deco b" src="assets/st-nota.png" alt="">
+    <img class="portada" data-anim="zoom" src="assets/guerreras.png" alt="Guerreras K-pop">
+    <h2 class="nombre" data-anim="letras">Andreita</h2>
+    <p class="edad" data-anim="rebote">5 añitos</p>
+    <p data-anim="subir">¡Ponte tus brillos y ven a cantar y bailar conmigo en mi cumpleaños!</p>
+    <p data-anim="subir">Habrá muchas sorpresas y regalos</p>
+    <p></p>
+    
+  </section>
+  <section class="fecha">
+    <img class="deco e" src="assets/st-cromo.png" alt=""><img class="deco f" src="assets/st-corazon.png" alt="">
+    <div class="panel">
+      <p class="semana" data-anim="izq">Domingo</p>
+      <div class="fila"><span data-anim="izq">Diciembre</span><strong data-anim="giro">27</strong><span data-anim="der">2026</span></div>
+      <p class="hora" data-anim="der">a las 14:00</p>
+    </div>
+  </section>
+  <section class="cuenta">
+    <img class="deco e" src="assets/st-brillo.png" alt=""><img class="deco f" src="assets/st-lazo.png" alt="">
+    <h3 id="titulo-cuenta" data-anim="subir">El show empieza en</h3>
+    <div class="reloj" data-anim="voltear"><div><b id="d">0</b>días</div><div><b id="h">0</b>horas</div><div><b id="m">0</b>min</div><div><b id="s">0</b>seg</div></div>
+    <div class="eq" aria-hidden="true"></div>
+  </section>
+  <section class="galeria">
+    <img class="deco e" src="assets/st-corazon.png" alt=""><img class="deco f" src="assets/st-brillo.png" alt="">
+    <h3 data-anim="subir">Las estrellas de la noche</h3>
+    <div class="fotos" data-anim="abanico"><img src="assets/foto1.png" alt="Foto 1"><img src="assets/foto2.png" alt="Foto 2"><img src="assets/foto3.png" alt="Foto 3"></div>
+    <p data-anim="rebote">Y nuestra estrella principal</p>
+    <div class="estrella" data-anim="giro"><img src="assets/andreita.png" alt="Andreita"></div>
+  </section>
+  <section class="lugar">
+    <img class="deco e" src="assets/st-lazo.png" alt=""><img class="deco f" src="assets/st-cromo.png" alt="">
+    <h3 data-anim="subir">El escenario</h3>
+    <iframe data-anim="zoom" title="Mapa del salón" src="https://maps.google.com/maps?q=-17.3560242,-66.1799939&z=17&output=embed"></iframe>
+    <p data-anim="izq">Salón de Eventos YOIS<br>Zona Colquiri Norte, Cochabamba</p>
+    <a class="boton" data-anim="der" href="https://maps.app.goo.gl/XEheqg6zs7DJVMCz6" target="_blank" rel="noopener">Abrir en Google Maps</a>
+  </section>
+  <section class="confirmar">
+    <img class="deco c" src="assets/st-neon.png" alt=""><img class="deco d" src="assets/st-nota.png" alt="">
+    <h3 data-anim="zoom">¡Confirma tu entrada!</h3>
+    <div data-anim="rebote"><a id="si" class="boton si" href="https://wa.me/59169444344?text=SI%20asistir%C3%A9" target="_blank" rel="noopener">¡Confirmo mi asistencia!</a></div>
+    <p data-anim="subir">Se abrirá WhatsApp</p>
+    
+  </section>
+</main>
+<button id="musica" hidden>Pausar música</button>
+<audio id="cancion" src="assets/cancion.mp3" loop preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
